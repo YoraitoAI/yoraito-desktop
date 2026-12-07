@@ -14,7 +14,7 @@
       "paths": {
         "win": [
           "%LOCALAPPDATA%/Programs/Yoraito/Yoraito.exe",
-          "%USERPROFILE%/.yoraito/apps/model-diff/yoraito-model-diff-windows-x64.exe"
+          "~/.yoraito/apps/model-diff/yoraito-model-diff-windows-x64.exe"
         ],
         "mac": [
           "/Applications/Yoraito.app",

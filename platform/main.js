@@ -17,6 +17,7 @@ let window = null;
 function expand(value) {
   return value
     .replace(/%LOCALAPPDATA%/g, process.env.LOCALAPPDATA || "")
+    .replace(/%USERPROFILE%/g, process.env.USERPROFILE || os.homedir())
     .replace(/^~(?=$|\/)/, os.homedir());
 }
 
