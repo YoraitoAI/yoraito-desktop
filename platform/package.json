@@ -1,0 +1,12 @@
+{
+  "name": "yoraito-desktop",
+  "productName": "Yoraito Desktop",
+  "version": "2.0.0",
+  "description": "One Yoraito desktop app for Model Diff, Sync and the rest of the Labs tools.",
+  "main": "main.js",
+  "private": true,
+  "author": "Yoraito",
+  "license": "AGPL-3.0-only",
+  "scripts": {"start": "electron ."},
+  "devDependencies": {"electron": "45.3.2", "electron-builder": "26.18.0"}
+}

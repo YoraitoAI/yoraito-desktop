@@ -1,0 +1,52 @@
+{
+  "version": "2.0.0",
+  "tools": [
+    {
+      "id": "model-diff",
+      "name": "Model Diff",
+      "description": "Compare two Excel or CSV models: cells, formulas, structure and downstream impact.",
+      "version": "1.1.0",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/latest",
+      "installers": {
+        "win": "yoraito-model-diff-windows-x64.exe"
+      },
+      "installArgs": {},
+      "paths": {
+        "win": [
+          "%LOCALAPPDATA%/Programs/Yoraito/Yoraito.exe",
+          "%USERPROFILE%/.yoraito/apps/model-diff/yoraito-model-diff-windows-x64.exe"
+        ],
+        "mac": [
+          "/Applications/Yoraito.app",
+          "~/Applications/Yoraito.app"
+        ]
+      }
+    },
+    {
+      "id": "sync",
+      "name": "Sync",
+      "description": "Keep a dated copy of QuickBooks, Xero, Zoho Books or TallyPrime books on this computer and refresh Excel.",
+      "version": "0.1.0-alpha.2",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-sync/releases/latest",
+      "installers": {
+        "win": "yoraito-sync-setup.exe"
+      },
+      "installArgs": {
+        "win": [
+          "/VERYSILENT",
+          "/SUPPRESSMSGBOXES",
+          "/NORESTART",
+          "/CURRENTUSER"
+        ]
+      },
+      "paths": {
+        "win": [
+          "%LOCALAPPDATA%/Programs/Yoraito Sync/yoraito-sync.exe"
+        ],
+        "mac": []
+      }
+    }
+  ],
+  "claudeUrl": "https://github.com/YoraitoAI/yoraito-sync/releases/latest",
+  "excelUrl": "https://yoraito.ai/labs/model-diff"
+}

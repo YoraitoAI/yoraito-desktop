@@ -1,0 +1,3 @@
+node_modules/
+modules/
+electron-builder.json

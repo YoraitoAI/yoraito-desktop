@@ -1,0 +1,50 @@
+name: Yoraito Desktop build
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ['desktop-v*']
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch the current module installers
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p platform/modules
+          gh release download v0.1.0-alpha --repo YoraitoAI/yoraito-model-diff --pattern 'yoraito-model-diff-windows-x64.exe' --dir platform/modules --clobber
+          gh release download --repo YoraitoAI/yoraito-sync --pattern 'yoraito-sync-setup.exe' --dir platform/modules --clobber
+          ls -lh platform/modules
+      - name: Build the catalogue and installer
+        working-directory: platform
+        run: |
+          npm ci
+          python build.py
+      - name: Upload the installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: yoraito-desktop-installer
+          path: release-desktop/Yoraito-Desktop-Setup-*.exe
+          if-no-files-found: error
+          retention-days: 7
+      - name: Publish on a desktop tag
+        if: startsWith(github.ref, 'refs/tags/desktop-v')
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" release-desktop/Yoraito-Desktop-Setup-*.exe release-desktop/*.sha256 \
+            --repo YoraitoAI/yoraito-desktop --title "Yoraito Desktop ${GITHUB_REF_NAME#desktop-v}" --generate-notes
