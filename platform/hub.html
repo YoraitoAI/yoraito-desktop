@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yoraito Desktop</title>
+<style>
+  :root { --ink:#0b1e3d; --paper:#f7f5ef; --gold:#c9a24b; --body:#44536b; --line:#d9d5ca; --ok:#2d7a4f; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--body); background:var(--paper); }
+  header { background:var(--ink); color:#fff; padding:34px 42px 30px; }
+  header .mark { color:var(--gold); font-size:11px; letter-spacing:.18em; font-weight:700; }
+  header h1 { margin:8px 0 6px; font-size:32px; letter-spacing:-.03em; }
+  header p { margin:0; max-width:720px; color:#c5cfdf; line-height:1.5; }
+  main { max-width:980px; margin:0 auto; padding:34px 42px 50px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  .card { background:#fff; border:1px solid var(--line); padding:22px; display:flex; flex-direction:column; min-height:220px; }
+  .card h2 { margin:0 0 4px; color:var(--ink); font-size:21px; }
+  .card .version { color:var(--body); font-size:11px; letter-spacing:.08em; margin-bottom:12px; }
+  .card p { margin:0 0 18px; line-height:1.55; flex:1; }
+  .actions { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  button { border:1px solid var(--ink); background:var(--ink); color:#fff; padding:10px 18px; font:inherit; font-size:13px; font-weight:700; cursor:pointer; }
+  button.secondary { background:transparent; color:var(--ink); }
+  button:disabled { opacity:.55; cursor:default; }
+  .status { font-size:12px; font-weight:700; }
+  .status.ready { color:var(--ok); }
+  .status.missing { color:#9a3b2e; }
+  .footer { margin-top:26px; padding-top:20px; border-top:1px solid var(--line); display:flex; gap:18px; flex-wrap:wrap; font-size:13px; }
+  .footer a { color:var(--ink); font-weight:700; text-decoration:none; }
+  .fine { margin-top:18px; color:#6d7788; font-size:12px; line-height:1.5; }
+  @media (max-width:760px) { .grid { grid-template-columns:1fr; } header,main { padding-left:22px; padding-right:22px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="mark">YORaito Labs</div>
+  <h1>Yoraito Desktop</h1>
+  <p>One place for the Yoraito tools on this computer. Install a tool once; it keeps its data in its own folder. Updates come from the same release.</p>
+</header>
+<main>
+  <div class="grid" id="grid"></div>
+  <div class="footer">
+    <a href="#" id="claude">Claude Desktop extension</a>
+    <a href="#" id="excel">Excel and Sheets</a>
+    <a href="https://yoraito.ai/labs" id="labs">All Labs tools</a>
+  </div>
+  <p class="fine" id="fine"></p>
+</main>
+<script src="hub.js"></script>
+</body>
+</html>
