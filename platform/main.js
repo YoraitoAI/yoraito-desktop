@@ -39,6 +39,10 @@ function catalogue() {
   };
 }
 
+function appsDir(tool) {
+  return path.join(process.env.YORAITO_HOME || path.join(os.homedir(), ".yoraito"), "apps", tool.id);
+}
+
 function modulePath(tool) {
   const file = (tool.installers || {})[process.platform === "win32" ? "win" : "mac"];
   if (!file) return null;
@@ -94,8 +98,18 @@ function installTool(tool) {
     return { ok: true, opened: bundled };
   }
   const args = ((tool.installArgs || {})[process.platform === "win32" ? "win" : "mac"] || []);
-  spawn(bundled, args, { detached: true, stdio: "ignore" }).unref();
-  return { ok: true, started: path.basename(bundled) };
+  if (args.length) {
+    spawn(bundled, args, { detached: true, stdio: "ignore" }).unref();
+    return { ok: true, started: path.basename(bundled) };
+  }
+  // A portable module: copy it into the user's app folder, then open it from the catalogue path.
+  const target = appsDir(tool);
+  fs.mkdirSync(target, { recursive: true });
+  const destination = path.join(target, path.basename(bundled));
+  fs.copyFileSync(bundled, destination);
+  try { fs.chmodSync(destination, 0o755); } catch { /* Windows ignores mode */ }
+  spawn(destination, [], { detached: true, stdio: "ignore" }).unref();
+  return { ok: true, copied: destination };
 }
 
 ipcMain.handle("tools:list", () => catalogue());

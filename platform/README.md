@@ -21,7 +21,7 @@ and installed silently on click. Without them, the button opens the release page
 Put the standalone installers in `platform/modules/`:
 
 ```text
-Yoraito-Setup.exe
+yoraito-model-diff-windows-x64.exe
 yoraito-sync-setup.exe
 ```
 
