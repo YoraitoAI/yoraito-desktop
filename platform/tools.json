@@ -1,11 +1,14 @@
 {
-  "version": "2.0.1",
+  "version": "2.1.0",
   "tools": [
     {
       "id": "model-diff",
       "name": "Model Diff",
+      "category": "Models",
+      "kind": "Desktop",
       "description": "Compare two Excel or CSV models: cells, formulas, structure and downstream impact.",
       "version": "1.1.0",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/latest",
       "downloadUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/latest",
       "installers": {
         "win": "yoraito-model-diff-windows-x64.exe"
@@ -25,9 +28,12 @@
     {
       "id": "sync",
       "name": "Sync",
+      "category": "Books",
+      "kind": "Desktop",
       "description": "Keep a dated copy of QuickBooks, Xero, Zoho Books or TallyPrime books on this computer and refresh Excel.",
       "version": "0.1.0-alpha.2",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-sync/releases/latest",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-sync/releases/tag/v0.1.0-alpha.2",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-sync/releases/tag/v0.1.0-alpha.2",
       "installers": {
         "win": "yoraito-sync-setup.exe"
       },
@@ -45,8 +51,109 @@
         ],
         "mac": []
       }
+    },
+    {
+      "id": "reporting",
+      "name": "Reporting",
+      "category": "Reporting",
+      "kind": "Desktop",
+      "description": "KPIs, budget variance, statements, scorecard, MIS pack and review/sign-off from a trial balance.",
+      "version": "0.1.0-alpha.1",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.1",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.1",
+      "installArgs": {
+        "win": [
+          "/S"
+        ]
+      },
+      "paths": {
+        "win": [
+          "%LOCALAPPDATA%/Programs/Yoraito Reporting/Yoraito Reporting.exe"
+        ],
+        "mac": []
+      }
+    },
+    {
+      "id": "tax",
+      "name": "Tax",
+      "category": "Tax",
+      "kind": "Desktop",
+      "description": "Local US individual tax preparation with documents, Form 1040, schedules and an evidence trail.",
+      "version": "0.1.0-alpha.1",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.1",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.1",
+      "installArgs": {
+        "win": [
+          "/S"
+        ]
+      },
+      "paths": {
+        "win": [
+          "%LOCALAPPDATA%/Programs/Yoraito Tax/Yoraito Tax.exe"
+        ],
+        "mac": []
+      }
+    },
+    {
+      "id": "recon",
+      "name": "Recon",
+      "category": "Close",
+      "kind": "Desktop",
+      "description": "Match GL, bank, subledger and processor files; review exceptions and export an Excel reconciliation.",
+      "version": "0.1.0-alpha.1",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-recon/releases/tag/v0.1.0-alpha.1",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-recon/releases/tag/v0.1.0-alpha.1",
+      "installArgs": {
+        "win": [
+          "/S"
+        ]
+      },
+      "paths": {
+        "win": [
+          "%LOCALAPPDATA%/Programs/Yoraito Recon/Yoraito Recon.exe"
+        ],
+        "mac": []
+      }
+    },
+    {
+      "id": "captable",
+      "name": "Cap Table",
+      "category": "Equity",
+      "kind": "Desktop",
+      "description": "Equity, grants, vesting, SAFEs, rounds, 409A and compliance checks on this computer.",
+      "version": "0.1.0-alpha.1",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.1",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.1",
+      "installArgs": {
+        "win": [
+          "/S"
+        ]
+      },
+      "paths": {
+        "win": [
+          "%LOCALAPPDATA%/Programs/Yoraito Cap Table/Yoraito Cap Table.exe"
+        ],
+        "mac": []
+      }
+    },
+    {
+      "id": "evidence",
+      "name": "Evidence",
+      "category": "Audit",
+      "kind": "CLI / MCP",
+      "description": "Build evidence packs whose figures can be re-computed and verified offline by an auditor.",
+      "version": "1.0.0-rc.1",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-evidence/releases/tag/v1.0.0-rc.1",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-evidence/releases/tag/v1.0.0-rc.1",
+      "installArgs": {
+        "win": []
+      },
+      "paths": {
+        "win": [],
+        "mac": []
+      }
     }
   ],
-  "claudeUrl": "https://github.com/YoraitoAI/yoraito-sync/releases/latest",
+  "claudeUrl": "https://github.com/YoraitoAI/yoraito-sync/releases/tag/v0.1.0-alpha.2",
   "excelUrl": "https://yoraito.ai/labs/model-diff"
 }

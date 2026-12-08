@@ -36,7 +36,7 @@ function catalogue() {
     version: app.getVersion(),
     claudeUrl: data.claudeUrl,
     excelUrl: data.excelUrl,
-    tools: data.tools.map((tool) => ({ ...tool, installed: installedPath(tool) })),
+    tools: data.tools.map((tool) => ({ ...tool, installed: installedPath(tool), bundled: Boolean(modulePath(tool)) })),
   };
 }
 

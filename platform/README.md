@@ -1,7 +1,8 @@
 # Yoraito Desktop
 
-One catalogue and installer for the Yoraito tools. The first release contains Model Diff and Sync as
-modules; later releases add more tools to the same catalogue.
+One catalogue and installer for the Yoraito tools. The 2.1 catalogue lists Model Diff, Sync, Reporting,
+Tax, Recon, Cap Table and Evidence. Model Diff and Sync are bundled in the platform installer; the
+other tools open their signed release page so the platform installer stays small.
 
 ## Two editions
 
@@ -12,9 +13,10 @@ Both use the same engine and the same `~/.yoraito/<tool>` data folder. There is 
 
 ## Modules
 
-`tools.json` lists the modules. The catalogue detects installed copies and offers **Install** or **Open**.
-When the module installers are placed in `platform/modules/`, they are bundled into the platform installer
-and installed silently on click. Without them, the button opens the release page.
+`tools.json` lists the modules. The catalogue detects installed copies and offers **Open**, **Install**
+for a bundled module, or **Get installer** for a module downloaded from its release page. When the module
+installers are placed in `platform/modules/`, they are bundled into the platform installer and installed
+silently on click. Without them, the button opens the release page.
 
 ## Build
 

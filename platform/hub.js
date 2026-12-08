@@ -10,8 +10,10 @@ function status(tool) {
 }
 
 function card(tool) {
-  const label = tool.installed ? "Open" : "Install";
+  const label = tool.installed ? "Open" : tool.bundled ? "Install" : tool.kind === "CLI / MCP" ? "Get" : "Get installer";
+  const meta = [tool.category, tool.kind].filter(Boolean).join(" · ");
   return `<article class="card">
+    <div class="meta">${meta}</div>
     <h2>${tool.name}</h2>
     <div class="version">v${tool.version}</div>
     <p>${tool.description}</p>
@@ -27,7 +29,8 @@ async function render() {
   catalogue = await window.yoraito.tools();
   grid.innerHTML = catalogue.tools.map(card).join("");
   document.getElementById("fine").textContent =
-    `Yoraito Desktop ${catalogue.version}. Modules keep their own data under ~/.yoraito. Nothing is uploaded by this window.`;
+    `Yoraito Desktop ${catalogue.version}. Modules keep their own data under ~/.yoraito. ` +
+    `Those marked Get install from their release page; nothing is uploaded by this window.`;
 }
 
 grid.addEventListener("click", async (event) => {
