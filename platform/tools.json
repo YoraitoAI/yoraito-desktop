@@ -152,6 +152,27 @@
         "win": [],
         "mac": []
       }
+    },
+    {
+      "id": "expenses",
+      "name": "Expenses",
+      "category": "Spend",
+      "kind": "Desktop",
+      "description": "Receipt capture with local OCR, approval chains, reimbursements, budgets and expense reports.",
+      "version": "0.1.0-alpha.1",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-expenses/releases/tag/v0.1.0-alpha.1",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-expenses/releases/tag/v0.1.0-alpha.1",
+      "installArgs": {
+        "win": [
+          "/S"
+        ]
+      },
+      "paths": {
+        "win": [
+          "%LOCALAPPDATA%/Programs/Yoraito Expenses/Yoraito Expenses.exe"
+        ],
+        "mac": []
+      }
     }
   ],
   "claudeUrl": "https://github.com/YoraitoAI/yoraito-suite/releases/tag/suite-v0.3.0",
