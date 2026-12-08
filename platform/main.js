@@ -30,13 +30,28 @@ function installedPath(tool) {
   return null;
 }
 
+function mcpCommand(tool) {
+  const mcp = tool.mcp;
+  if (!mcp) return null;
+  const candidate = (mcp[process.platform === "win32" ? "win" : "mac"] || "").trim();
+  if (!candidate) return null;
+  const command = expand(candidate);
+  if (!fs.existsSync(command)) return null;
+  return { command, args: mcp.args || [] };
+}
+
 function catalogue() {
   const data = JSON.parse(fs.readFileSync(TOOLS, "utf8"));
   return {
     version: app.getVersion(),
     claudeUrl: data.claudeUrl,
     excelUrl: data.excelUrl,
-    tools: data.tools.map((tool) => ({ ...tool, installed: installedPath(tool), bundled: Boolean(modulePath(tool)) })),
+    tools: data.tools.map((tool) => ({
+      ...tool,
+      installed: installedPath(tool),
+      mcp: mcpCommand(tool),
+      bundled: Boolean(modulePath(tool)),
+    })),
   };
 }
 
