@@ -50,6 +50,12 @@
           "%LOCALAPPDATA%/Programs/Yoraito Sync/yoraito-sync.exe"
         ],
         "mac": []
+      },
+      "mcp": {
+        "win": "%LOCALAPPDATA%/Programs/Yoraito Sync/yoraito-sync.exe",
+        "args": [
+          "mcp"
+        ]
       }
     },
     {
@@ -71,6 +77,10 @@
           "%LOCALAPPDATA%/Programs/Yoraito Reporting/Yoraito Reporting.exe"
         ],
         "mac": []
+      },
+      "mcp": {
+        "win": "%LOCALAPPDATA%/Programs/Yoraito Reporting/resources/mcp/yoraito-reporting-mcp.exe",
+        "args": []
       }
     },
     {
@@ -92,6 +102,10 @@
           "%LOCALAPPDATA%/Programs/Yoraito Tax/Yoraito Tax.exe"
         ],
         "mac": []
+      },
+      "mcp": {
+        "win": "%LOCALAPPDATA%/Programs/Yoraito Tax/resources/mcp/yoraito-tax-mcp.exe",
+        "args": []
       }
     },
     {
@@ -113,6 +127,10 @@
           "%LOCALAPPDATA%/Programs/Yoraito Recon/Yoraito Recon.exe"
         ],
         "mac": []
+      },
+      "mcp": {
+        "win": "%LOCALAPPDATA%/Programs/Yoraito Recon/resources/mcp/yoraito-recon-mcp.exe",
+        "args": []
       }
     },
     {
@@ -134,6 +152,10 @@
           "%LOCALAPPDATA%/Programs/Yoraito Cap Table/Yoraito Cap Table.exe"
         ],
         "mac": []
+      },
+      "mcp": {
+        "win": "%LOCALAPPDATA%/Programs/Yoraito Cap Table/resources/mcp/yoraito-captable-mcp.exe",
+        "args": []
       }
     },
     {
@@ -172,6 +194,10 @@
           "%LOCALAPPDATA%/Programs/Yoraito Expenses/Yoraito Expenses.exe"
         ],
         "mac": []
+      },
+      "mcp": {
+        "win": "%LOCALAPPDATA%/Programs/Yoraito Expenses/resources/mcp/yoraito-expenses-mcp.exe",
+        "args": []
       }
     }
   ],
