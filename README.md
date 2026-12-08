@@ -2,10 +2,10 @@
 
 ## Yoraito Desktop
 
-`platform/` is the first Yoraito Desktop catalogue: one installer that detects, installs and opens
-Model Diff and Sync, and links to the Claude extension and Excel/Sheets surfaces. See
-[platform/README.md](platform/README.md). The rest of this repository is the shared packaging
-template for individual tools.
+`platform/` is the Yoraito Desktop 2.1 catalogue: one installer that detects, installs and opens
+Model Diff and Sync, lists Reporting, Tax, Recon, Cap Table and Evidence with links to their
+releases, and points at the one 112-tool Claude extension. See [platform/README.md](platform/README.md).
+The rest of this repository is the shared packaging template for individual tools.
 
 The shared Windows packaging for Yoraito tools. There are two ways to ship a tool, depending on what it is:
 
