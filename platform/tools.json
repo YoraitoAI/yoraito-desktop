@@ -2,6 +2,29 @@
   "version": "2.1.0",
   "tools": [
     {
+      "id": "work",
+      "name": "YoraitoWork",
+      "category": "Workspace",
+      "kind": "Workspace",
+      "description": "The free finance agent workspace: files, flows, approvals and evidence in one local app.",
+      "version": "0.1.0-alpha.1",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.1",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.1",
+      "installArgs": {
+        "win": [],
+        "mac": []
+      },
+      "paths": {
+        "win": [
+          "%LOCALAPPDATA%/Programs/YoraitoWork/YoraitoWork.exe"
+        ],
+        "mac": [
+          "/Applications/YoraitoWork.app",
+          "~/Applications/YoraitoWork.app"
+        ]
+      }
+    },
+    {
       "id": "model-diff",
       "name": "Model Diff",
       "category": "Models",
@@ -64,9 +87,9 @@
       "category": "Reporting",
       "kind": "Desktop",
       "description": "KPIs, budget variance, statements, scorecard, MIS pack and review/sign-off from a trial balance.",
-      "version": "0.1.0-alpha.1",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.1",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.1",
+      "version": "0.1.0-alpha.2",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.2",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.2",
       "installArgs": {
         "win": [
           "/S"
@@ -89,9 +112,9 @@
       "category": "Tax",
       "kind": "Desktop",
       "description": "Local US individual tax preparation with documents, Form 1040, schedules and an evidence trail.",
-      "version": "0.1.0-alpha.1",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.1",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.1",
+      "version": "0.1.0-alpha.2",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.2",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.2",
       "installArgs": {
         "win": [
           "/S"
@@ -114,9 +137,9 @@
       "category": "Close",
       "kind": "Desktop",
       "description": "Match GL, bank, subledger and processor files; review exceptions and export an Excel reconciliation.",
-      "version": "0.1.0-alpha.1",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-recon/releases/tag/v0.1.0-alpha.1",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-recon/releases/tag/v0.1.0-alpha.1",
+      "version": "0.1.0-alpha.2",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-recon/releases/tag/v0.1.0-alpha.2",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-recon/releases/tag/v0.1.0-alpha.2",
       "installArgs": {
         "win": [
           "/S"
@@ -139,9 +162,9 @@
       "category": "Equity",
       "kind": "Desktop",
       "description": "Equity, grants, vesting, SAFEs, rounds, 409A and compliance checks on this computer.",
-      "version": "0.1.0-alpha.1",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.1",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.1",
+      "version": "0.1.0-alpha.2",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.2",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.2",
       "installArgs": {
         "win": [
           "/S"
@@ -181,9 +204,9 @@
       "category": "Spend",
       "kind": "Desktop",
       "description": "Receipt capture with local OCR, approval chains, reimbursements, budgets and expense reports.",
-      "version": "0.1.0-alpha.1",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-expenses/releases/tag/v0.1.0-alpha.1",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-expenses/releases/tag/v0.1.0-alpha.1",
+      "version": "0.1.0-alpha.2",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-expenses/releases/tag/v0.1.0-alpha.2",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-expenses/releases/tag/v0.1.0-alpha.2",
       "installArgs": {
         "win": [
           "/S"

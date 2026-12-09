@@ -10,7 +10,7 @@ function status(tool) {
 }
 
 function card(tool) {
-  const label = tool.installed ? "Open" : tool.bundled ? "Install" : tool.kind === "CLI / MCP" ? "Get" : "Get installer";
+  const label = tool.installed ? "Open" : tool.bundled ? "Install" : tool.kind === "Workspace" ? "Get YoraitoWork" : tool.kind === "CLI / MCP" ? "Get" : "Get installer";
   const meta = [tool.category, tool.kind].filter(Boolean).join(" · ");
   return `<article class="card">
     <div class="meta">${meta}</div>
