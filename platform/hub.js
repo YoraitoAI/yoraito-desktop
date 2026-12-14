@@ -10,8 +10,10 @@ function status(tool) {
 }
 
 function card(tool) {
-  const label = tool.installed ? "Open" : tool.bundled ? "Install" : tool.kind === "Workspace" ? "Get YoraitoWork" : tool.kind === "CLI / MCP" ? "Get" : "Get installer";
-  const meta = [tool.category, tool.kind].filter(Boolean).join(" · ");
+  const unavailable = tool.public === false && !tool.installed;
+  const label = unavailable ? "Not public yet" : tool.installed ? "Open" : tool.bundled ? "Install" : tool.kind === "Workspace" ? "Get YoraitoWork" : tool.kind === "CLI / MCP" ? "Get" : "Get installer";
+  // Category and kind can be the same word (YoraitoWork is a Workspace of kind Workspace): show it once.
+  const meta = [...new Set([tool.category, tool.kind].filter(Boolean))].join(" · ");
   return `<article class="card">
     <div class="meta">${meta}</div>
     <h2>${tool.name}</h2>
@@ -19,7 +21,7 @@ function card(tool) {
     <p>${tool.description}</p>
     <div class="actions">
       <button data-open="${tool.id}" ${tool.installed ? "" : "disabled"}>Open</button>
-      <button class="secondary" data-install="${tool.id}">${label}</button>
+      <button class="secondary" data-install="${tool.id}" ${unavailable ? "disabled" : ""}>${label}</button>
       ${status(tool)}
     </div>
   </article>`;

@@ -105,6 +105,8 @@ function openTool(tool) {
 
 function installTool(tool) {
   const bundled = modulePath(tool);
+  // A tool whose release page is not public yet would open a GitHub 404 for anyone outside the organization.
+  if (!bundled && tool.public === false) return { ok: false, reason: "not_public" };
   if (!bundled) {
     shell.openExternal(tool.downloadUrl);
     return { ok: true, opened: tool.downloadUrl };

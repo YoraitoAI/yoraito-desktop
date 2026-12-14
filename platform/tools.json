@@ -30,9 +30,9 @@
       "category": "Models",
       "kind": "Desktop",
       "description": "Compare two Excel or CSV models: cells, formulas, structure and downstream impact.",
-      "version": "1.1.0",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/latest",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/latest",
+      "version": "0.1.0-alpha",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/tag/v0.1.0-alpha",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/tag/v0.1.0-alpha",
       "installers": {
         "win": "yoraito-model-diff-windows-x64.exe"
       },
@@ -196,7 +196,8 @@
       "paths": {
         "win": [],
         "mac": []
-      }
+      },
+      "public": false
     },
     {
       "id": "expenses",
@@ -204,9 +205,9 @@
       "category": "Spend",
       "kind": "Desktop",
       "description": "Receipt capture with local OCR, approval chains, reimbursements, budgets and expense reports.",
-      "version": "0.1.0-alpha.2",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-expenses/releases/tag/v0.1.0-alpha.2",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-expenses/releases/tag/v0.1.0-alpha.2",
+      "version": "0.1.0-alpha.3",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-expenses/releases/tag/v0.1.0-alpha.3",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-expenses/releases/tag/v0.1.0-alpha.3",
       "installArgs": {
         "win": [
           "/S"
@@ -224,6 +225,6 @@
       }
     }
   ],
-  "claudeUrl": "https://github.com/YoraitoAI/yoraito-suite/releases/tag/suite-v0.4.1",
+  "claudeUrl": "https://github.com/YoraitoAI/yoraito-suite/releases/tag/suite-v0.4.2",
   "excelUrl": "https://yoraito.ai/labs/model-diff"
 }
