@@ -1,10 +1,28 @@
 # yoraito-desktop
 
+## Install Yoraito Desktop (Windows)
+
+1. Open the [Yoraito Desktop releases](https://github.com/YoraitoAI/yoraito-desktop/releases) and pick the **newest** release
+   at the top of the list. The newest builds are marked *Pre-release*; the one labelled *Latest* can be older.
+2. Under **Assets**, download `Yoraito-Desktop-Setup-<version>.exe`.
+3. Double-click it. The installer is not signed yet, so Windows may show **"Windows protected your PC"**: click
+   **More info**, then **Run anyway**. On a PC with *Smart App Control* turned on, Windows blocks unsigned installers
+   with no way past the warning; install on a PC where it is off, or ask your IT team.
+4. Yoraito Desktop opens when it finishes and adds a Start menu and desktop shortcut. It installs for your user only and
+   needs no administrator rights.
+5. Optional, to check the download: in PowerShell run `Get-FileHash .\Yoraito-Desktop-Setup-<version>.exe` and compare the
+   result with the `.sha256` file next to the installer on the release page.
+
+Each tool keeps its data in `%USERPROFILE%\.yoraito\<tool>`; uninstalling (Settings > Apps) keeps that folder.
+
+The rest of this page is for developers packaging a Yoraito tool.
+
+
 ## Yoraito Desktop
 
 `platform/` is the Yoraito Desktop 2.1 catalogue: one installer that detects, installs and opens
 Model Diff and Sync, lists Reporting, Tax, Recon, Cap Table and Evidence with links to their
-releases, and points at the one 112-tool Claude extension. See [platform/README.md](platform/README.md).
+releases, and points at the one Claude Desktop extension for all the tools. See [platform/README.md](platform/README.md).
 The rest of this repository is the shared packaging template for individual tools.
 
 The shared Windows packaging for Yoraito tools. There are two ways to ship a tool, depending on what it is:
