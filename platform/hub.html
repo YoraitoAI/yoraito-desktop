@@ -6,24 +6,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yoraito Desktop</title>
 <style>
-  :root { --ink:#0b1e3d; --paper:#f7f5ef; --gold:#c9a24b; --body:#44536b; --line:#d9d5ca; --ok:#2d7a4f; }
+  /* Yoraito Labs lockups v2: ink, paper and gold. Gold as text on a light ground uses --gold-text (5:1). */
+  :root { --ink:#10192E; --paper:#FAF8F3; --gold:#D9A441; --gold-text:#91681D; --body:#44536b; --line:#E3DED2; --ok:#2d7a4f; }
   * { box-sizing: border-box; }
   body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--body); background:var(--paper); }
   header { background:var(--ink); color:#fff; padding:34px 42px 30px; }
   header .mark { color:var(--gold); font-size:11px; letter-spacing:.18em; font-weight:700; text-transform:uppercase; }
-  header h1 { margin:8px 0 6px; font-size:32px; letter-spacing:-.03em; }
-  header p { margin:0; max-width:720px; color:#c5cfdf; line-height:1.5; }
+  header .lockup { display:block; height:44px; width:auto; margin:10px 0 12px -6px; }
+  header h1 { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  header p { margin:0; max-width:720px; color:#c9cfdb; line-height:1.5; }
   main { max-width:980px; margin:0 auto; padding:34px 42px 50px; }
   .grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
   .card { background:#fff; border:1px solid var(--line); padding:22px; display:flex; flex-direction:column; min-height:220px; }
-  .card .meta { color:var(--gold); font-size:10px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:8px; }
+  .card .meta { color:var(--gold-text); font-size:10px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:8px; }
   .card h2 { margin:0 0 4px; color:var(--ink); font-size:21px; }
   .card .version { color:var(--body); font-size:11px; letter-spacing:.08em; margin-bottom:12px; }
   .card p { margin:0 0 18px; line-height:1.55; flex:1; }
   .actions { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
-  button { border:1px solid var(--ink); background:var(--ink); color:#fff; padding:10px 18px; font:inherit; font-size:13px; font-weight:700; cursor:pointer; }
+  button { border:1px solid var(--ink); background:var(--ink); color:var(--paper); padding:10px 18px; font:inherit; font-size:13px; font-weight:700; cursor:pointer; }
   button.secondary { background:transparent; color:var(--ink); }
   button:disabled { opacity:.55; cursor:default; }
+  /* Focus: ink on the paper ground (gold is 2.1:1 there, under the 3:1 a focus ring needs); gold on the ink header. */
+  button:focus-visible, a:focus-visible { outline:2px solid var(--ink); outline-offset:2px; }
+  header a:focus-visible, header button:focus-visible { outline-color:var(--gold); }
   .status { font-size:12px; font-weight:700; }
   .status.ready { color:var(--ok); }
   .status.missing { color:#9a3b2e; }
@@ -36,6 +41,7 @@
 <body>
 <header>
   <div class="mark">Yoraito Labs</div>
+  <img class="lockup" src="assets/brand/desktop-lockup-paper-transparent.svg" alt="">
   <h1>Yoraito Desktop</h1>
   <p>One place for the Yoraito tools on this computer. Install or download a tool once; it keeps its data in its own folder. Updates come from the same release.</p>
 </header>

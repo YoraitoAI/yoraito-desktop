@@ -75,7 +75,7 @@ function createWindow() {
     minHeight: 560,
     title: "Yoraito Desktop",
     icon: path.join(__dirname, "assets", "icon.png"),
-    backgroundColor: "#0b1e3d",
+    backgroundColor: "#10192E",
     webPreferences: {
       preload: path.join(__dirname, "preload.js"),
       contextIsolation: true,

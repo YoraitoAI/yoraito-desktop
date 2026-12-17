@@ -13,7 +13,7 @@ The desktop app is the tool's own web app in a window. Electron starts the tool'
 | `build_desktop.py` | Builds the frontend, backend, notices and installer | no |
 | `loading.html` | Shown while the backend starts | no |
 | `package.json`, `package-lock.json` | Electron and electron-builder, pinned | no |
-| `make_icon.py`, `assets/` | The placeholder icon; replace `assets/icon.ico` with the tool's | the icon only |
+| `make_icon.py`, `assets/` | The Yoraito Labs icon (the mark from the lockups, gold ring and paper check on ink); replace `assets/icon.ico` with a tool's own icon if it has one | the icon only |
 
 ## The backend contract
 
