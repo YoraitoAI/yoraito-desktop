@@ -5,7 +5,7 @@
 The installer contains the catalogue and, when present, the module installers in
 ``platform/modules/``. Put the standalone installers there before building:
 
-    Yoraito-Setup.exe          (Model Diff, NSIS)
+    Yoraito-Setup-0.1.0-alpha.4.exe  (Model Diff, NSIS)
     yoraito-sync-setup.exe     (Sync, Inno Setup)
 
 Without them the catalogue still builds and links to the releases.

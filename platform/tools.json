@@ -1,5 +1,5 @@
 {
-  "version": "2.1.11",
+  "version": "2.1.12",
   "tools": [
     {
       "id": "work",
@@ -7,9 +7,9 @@
       "category": "Workspace",
       "kind": "Workspace",
       "description": "The free finance agent workspace: files, flows, approvals and evidence in one local app.",
-      "version": "0.1.0-alpha.7",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.7",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.7",
+      "version": "0.1.0-alpha.8",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.8",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.8",
       "installArgs": {
         "win": [],
         "mac": []
@@ -31,11 +31,11 @@
       "category": "Models",
       "kind": "Desktop",
       "description": "Compare two Excel or CSV models: cells, formulas, structure and downstream impact.",
-      "version": "0.1.0-alpha.3",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/tag/v0.1.0-alpha.3",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/tag/v0.1.0-alpha.3",
+      "version": "0.1.0-alpha.4",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/tag/v0.1.0-alpha.4",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/tag/v0.1.0-alpha.4",
       "installers": {
-        "win": "Yoraito-Setup-0.1.0-alpha.2.exe"
+        "win": "Yoraito-Setup-0.1.0-alpha.4.exe"
       },
       "installArgs": {
         "win": [
@@ -59,9 +59,9 @@
       "category": "Books",
       "kind": "Desktop",
       "description": "Keep a dated copy of QuickBooks, Xero, Zoho Books or TallyPrime books on this computer and refresh Excel.",
-      "version": "0.1.0-alpha.3",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-sync/releases/tag/v0.1.0-alpha.3",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-sync/releases/tag/v0.1.0-alpha.3",
+      "version": "0.1.0-alpha.4",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-sync/releases/tag/v0.1.0-alpha.4",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-sync/releases/tag/v0.1.0-alpha.4",
       "installers": {
         "win": "yoraito-sync-setup.exe"
       },
@@ -117,9 +117,9 @@
       "category": "Tax",
       "kind": "Desktop",
       "description": "Local US individual tax preparation with documents, Form 1040, schedules and an evidence trail.",
-      "version": "0.1.0-alpha.5",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.5",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.5",
+      "version": "0.1.0-alpha.6",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.6",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.6",
       "installArgs": {
         "win": [
           "/S"
@@ -167,9 +167,9 @@
       "category": "Equity",
       "kind": "Desktop",
       "description": "Equity, grants, vesting, SAFEs, rounds, 409A and compliance checks on this computer.",
-      "version": "0.1.0-alpha.5",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.5",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.5",
+      "version": "0.1.0-alpha.6",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.6",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-captable/releases/tag/v0.1.0-alpha.6",
       "installArgs": {
         "win": [
           "/S"
