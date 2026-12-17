@@ -1,5 +1,5 @@
 {
-  "version": "2.1.14",
+  "version": "2.1.15",
   "tools": [
     {
       "id": "work",
@@ -7,9 +7,9 @@
       "category": "Workspace",
       "kind": "Workspace",
       "description": "The free finance agent workspace: files, flows, approvals and evidence in one local app.",
-      "version": "0.1.0-alpha.8",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.8",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.8",
+      "version": "0.1.0-alpha.9",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.9",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.9",
       "installArgs": {
         "win": [
           "/S"
@@ -28,9 +28,9 @@
       },
       "downloads": {
         "win": {
-          "file": "yoraitowork-win-x64-0.1.0-alpha.8.exe",
-          "url": "https://github.com/YoraitoAI/yoraitowork/releases/download/work-v0.1.0-alpha.8/yoraitowork-win-x64-0.1.0-alpha.8.exe",
-          "sha256": "42778eb55d5555572aed2339618a18ebea9e46a0d363b90e01961f56a5fd6798"
+          "file": "yoraitowork-win-x64-0.1.0-alpha.9.exe",
+          "url": "https://github.com/YoraitoAI/yoraitowork/releases/download/work-v0.1.0-alpha.9/yoraitowork-win-x64-0.1.0-alpha.9.exe",
+          "sha256": "dabbeeec13556902b8fe049a263c3a9c3c0731edec97d47fe6629bce1faef58d"
         }
       }
     },
@@ -75,9 +75,9 @@
       "category": "Books",
       "kind": "Desktop",
       "description": "Keep a dated copy of QuickBooks, Xero, Zoho Books or TallyPrime books on this computer and refresh Excel.",
-      "version": "0.1.0-alpha.4",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-sync/releases/tag/v0.1.0-alpha.4",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-sync/releases/tag/v0.1.0-alpha.4",
+      "version": "0.1.0-alpha.5",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-sync/releases/tag/v0.1.0-alpha.5",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-sync/releases/tag/v0.1.0-alpha.5",
       "installers": {
         "win": "yoraito-sync-setup.exe"
       },
@@ -104,8 +104,8 @@
       "downloads": {
         "win": {
           "file": "yoraito-sync-setup.exe",
-          "url": "https://github.com/YoraitoAI/yoraito-sync/releases/download/v0.1.0-alpha.4/yoraito-sync-setup.exe",
-          "sha256": "144a6a1f81bbbe681731f605d5f422a827dc228d8195a6295a38147552fcab0b"
+          "url": "https://github.com/YoraitoAI/yoraito-sync/releases/download/v0.1.0-alpha.5/yoraito-sync-setup.exe",
+          "sha256": "3c83e3975d193641b37da108029203799a1684509fc188f29ee5e5d2291766ae"
         }
       }
     },
