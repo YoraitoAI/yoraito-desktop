@@ -10,6 +10,7 @@ const { spawn } = require("node:child_process");
 const fs = require("node:fs");
 const os = require("node:os");
 const path = require("node:path");
+const { downloadInstaller } = require("./installer");
 
 const TOOLS = path.join(__dirname, "tools.json");
 let window = null;
@@ -46,12 +47,16 @@ function catalogue() {
     version: app.getVersion(),
     claudeUrl: data.claudeUrl,
     excelUrl: data.excelUrl,
-    tools: data.tools.map((tool) => ({
-      ...tool,
-      installed: installedPath(tool),
-      mcp: mcpCommand(tool),
-      bundled: Boolean(modulePath(tool)),
-    })),
+    tools: data.tools.map((tool) => {
+      const bundled = Boolean(modulePath(tool));
+      return {
+        ...tool,
+        installed: installedPath(tool),
+        mcp: mcpCommand(tool),
+        bundled,
+        installable: bundled || (process.platform === "win32" && Boolean(downloadSpec(tool))),
+      };
+    }),
   };
 }
 
@@ -65,6 +70,12 @@ function modulePath(tool) {
   const base = app.isPackaged ? path.join(process.resourcesPath, "modules") : path.join(__dirname, "modules");
   const found = path.join(base, file);
   return fs.existsSync(found) ? found : null;
+}
+
+function downloadSpec(tool) {
+  const spec = (tool.downloads || {})[process.platform === "win32" ? "win" : "mac"];
+  if (!spec || !spec.url || !spec.sha256 || !spec.file) return null;
+  return spec;
 }
 
 function createWindow() {
@@ -103,31 +114,67 @@ function openTool(tool) {
   return { ok: true, target };
 }
 
-function installTool(tool) {
-  const bundled = modulePath(tool);
+function spawnDetached(file, args) {
+  return new Promise((resolve, reject) => {
+    const child = spawn(file, args, { detached: true, stdio: "ignore" });
+    child.once("error", reject);
+    child.once("spawn", () => {
+      child.unref();
+      resolve();
+    });
+  });
+}
+
+async function installTool(tool, onProgress) {
   // A tool whose release page is not public yet would open a GitHub 404 for anyone outside the organization.
-  if (!bundled && tool.public === false) return { ok: false, reason: "not_public" };
-  if (!bundled) {
-    shell.openExternal(tool.downloadUrl);
-    return { ok: true, opened: tool.downloadUrl };
-  }
-  if (process.platform === "darwin" && bundled.endsWith(".zip")) {
+  if (tool.public === false) return { ok: false, reason: "not_public", error: "This tool is not public yet." };
+  const bundled = modulePath(tool);
+  if (process.platform === "darwin" && bundled && bundled.endsWith(".zip")) {
     shell.openPath(bundled);
     return { ok: true, opened: bundled };
   }
+
+  let installer = bundled;
+  let downloaded = false;
+  if (!installer) {
+    const spec = downloadSpec(tool);
+    if (process.platform !== "win32" || !spec) {
+      shell.openExternal(tool.downloadUrl);
+      return { ok: true, opened: tool.downloadUrl };
+    }
+    try {
+      const dir = path.join(app.getPath("temp"), "yoraito-desktop");
+      installer = await downloadInstaller(spec, dir, (received, total) => {
+        if (onProgress) onProgress({ phase: "downloading", received, total });
+      });
+      downloaded = true;
+    } catch (err) {
+      return { ok: false, error: err.message || "The installer could not be downloaded." };
+    }
+  }
+
   const args = ((tool.installArgs || {})[process.platform === "win32" ? "win" : "mac"] || []);
   if (args.length) {
-    spawn(bundled, args, { detached: true, stdio: "ignore" }).unref();
-    return { ok: true, started: path.basename(bundled) };
+    try {
+      if (onProgress) onProgress({ phase: "installing" });
+      await spawnDetached(installer, args);
+      return { ok: true, started: path.basename(installer), downloaded };
+    } catch (err) {
+      return { ok: false, error: err.message || "The installer could not be started." };
+    }
   }
   // A portable module: copy it into the user's app folder, then open it from the catalogue path.
   const target = appsDir(tool);
   fs.mkdirSync(target, { recursive: true });
-  const destination = path.join(target, path.basename(bundled));
-  fs.copyFileSync(bundled, destination);
+  const destination = path.join(target, path.basename(installer));
+  fs.copyFileSync(installer, destination);
   try { fs.chmodSync(destination, 0o755); } catch { /* Windows ignores mode */ }
-  spawn(destination, [], { detached: true, stdio: "ignore" }).unref();
-  return { ok: true, copied: destination };
+  try {
+    await spawnDetached(destination, []);
+    return { ok: true, copied: destination, downloaded };
+  } catch (err) {
+    return { ok: false, error: err.message || "The program could not be started." };
+  }
 }
 
 ipcMain.handle("tools:list", () => catalogue());
@@ -136,10 +183,12 @@ ipcMain.handle("tools:open", (_event, id) => {
   if (!tool) return { ok: false, error: "unknown_tool" };
   return openTool(tool);
 });
-ipcMain.handle("tools:install", (_event, id) => {
+ipcMain.handle("tools:install", async (event, id) => {
   const tool = catalogue().tools.find((item) => item.id === id);
   if (!tool) return { ok: false, error: "unknown_tool" };
-  return installTool(tool);
+  return installTool(tool, (update) => {
+    if (!event.sender.isDestroyed()) event.sender.send("install:progress", { id, ...update });
+  });
 });
 ipcMain.handle("app:external", (_event, url) => {
   if (typeof url === "string" && url.startsWith("https://")) shell.openExternal(url);
@@ -154,3 +203,5 @@ app.on("second-instance", () => {
 app.whenReady().then(createWindow);
 app.on("window-all-closed", () => { if (process.platform !== "darwin") app.quit(); });
 app.on("activate", () => { if (!window) createWindow(); });
+
+module.exports = { catalogue, installTool, modulePath, downloadSpec };

@@ -1,8 +1,9 @@
 # Yoraito Desktop
 
 One catalogue and installer for the Yoraito tools. The 2.1 catalogue lists Model Diff, Sync, Reporting,
-Tax, Recon, Cap Table and Evidence. Model Diff and Sync are bundled in the platform installer; the
-other tools open their signed release page so the platform installer stays small.
+Tax, Recon, Cap Table, Expenses, YoraitoWork and Evidence. Model Diff and Sync are bundled in the
+platform installer; the other public tools download their official Windows installer from the GitHub
+release page on demand, verify its SHA-256, and run it.
 
 ## Two editions
 
@@ -14,9 +15,10 @@ Both use the same engine and the same `~/.yoraito/<tool>` data folder. There is 
 ## Modules
 
 `tools.json` lists the modules. The catalogue detects installed copies and offers **Open**, **Install**
-for a bundled module, or **Get installer** for a module downloaded from its release page. When the module
-installers are placed in `platform/modules/`, they are bundled into the platform installer and installed
-silently on click. Without them, the button opens the release page.
+or **Release page**. Model Diff and Sync come from `platform/modules/`; every other public tool has a
+`downloads.win` entry (direct asset URL, file name and SHA-256) and is downloaded to the temp folder,
+checked and run when **Install** is clicked. Without a bundled file or download entry, the button opens
+the release page. Evidence is not public yet.
 
 ## Build
 
@@ -40,8 +42,9 @@ Windows; macOS DMGs on macOS.
 
 ## Adding a tool
 
-1. Add a tool to `tools.json` (paths, installer filename, release URL).
-2. Put its installer in `platform/modules/`.
+1. Add a tool to `tools.json` (paths, installer filename, release URL, and its `downloads.win` asset URL
+   and SHA-256).
+2. Put its installer in `platform/modules/` to bundle it; otherwise Desktop downloads and verifies it on Install.
 3. Bump the platform version.
 4. Build and test Install/Open on a clean machine.
 

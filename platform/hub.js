@@ -13,7 +13,7 @@ function card(tool) {
   const unavailable = tool.public === false && !tool.installed;
   // An installed tool already has Open; its second button opens the release page (what changed, newer builds)
   // instead of repeating "Open" and silently re-running the installer.
-  const label = unavailable ? "Not public yet" : tool.installed ? "Release page" : tool.bundled ? "Install" : tool.kind === "Workspace" ? "Get YoraitoWork" : tool.kind === "CLI / MCP" ? "Get" : "Get installer";
+  const label = unavailable ? "Not public yet" : tool.installed ? "Release page" : tool.installable ? "Install" : tool.kind === "Workspace" ? "Get YoraitoWork" : tool.kind === "CLI / MCP" ? "Get" : "Get installer";
   // Category and kind can be the same word (YoraitoWork is a Workspace of kind Workspace): show it once.
   const meta = [...new Set([tool.category, tool.kind].filter(Boolean))].join(" · ");
   return `<article class="card">
@@ -34,7 +34,7 @@ async function render() {
   grid.innerHTML = catalogue.tools.map(card).join("");
   document.getElementById("fine").textContent =
     `Yoraito Desktop ${catalogue.version}. Each tool keeps its own data on this computer (most under ~/.yoraito). ` +
-    `Tools marked "Get installer" download from their release page; nothing is uploaded by this window.`;
+    `Install downloads the official installer from its GitHub release, checks its SHA-256, and runs it; nothing is uploaded by this window.`;
 }
 
 // A silent install takes longer than one look: check again until the tool shows as installed (two minutes at most).
@@ -51,6 +51,21 @@ function watchInstall(id) {
 // Back from an installer or a browser download: show what is installed now.
 window.addEventListener("focus", () => { render(); });
 
+if (window.yoraito.onInstallProgress) {
+  window.yoraito.onInstallProgress((info) => {
+    const button = grid.querySelector(`[data-install="${info.id}"]`);
+    if (!button) return;
+    if (info.phase === "downloading") {
+      const progress = info.total
+        ? `${Math.min(100, Math.round((info.received / info.total) * 100))}%`
+        : `${Math.round(info.received / (1024 * 1024))} MB`;
+      button.textContent = `Downloading… ${progress}`;
+    } else if (info.phase === "installing") {
+      button.textContent = "Installing…";
+    }
+  });
+}
+
 grid.addEventListener("click", async (event) => {
   const open = event.target.closest("[data-open]");
   const install = event.target.closest("[data-install]");
@@ -60,9 +75,20 @@ grid.addEventListener("click", async (event) => {
     if (!result.ok) await window.yoraito.install(open.dataset.open);
   }
   if (install) {
-    await window.yoraito.install(install.dataset.install);
-    setTimeout(render, 1200);
-    watchInstall(install.dataset.install);
+    clearInterval(watch);
+    watch = null;
+    install.disabled = true;
+    install.textContent = "Starting…";
+    const result = await window.yoraito.install(install.dataset.install);
+    if (result && result.ok) {
+      setTimeout(render, 1200);
+      watchInstall(install.dataset.install);
+    } else {
+      install.disabled = false;
+      install.textContent = result && result.error ? "Install failed — retry" : "Install";
+      if (result && result.error) document.getElementById("fine").textContent = result.error;
+      setTimeout(render, 6000);
+    }
   }
   if (release) {
     const tool = catalogue.tools.find((item) => item.id === release.dataset.release);

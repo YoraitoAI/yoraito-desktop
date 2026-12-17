@@ -1,5 +1,5 @@
 {
-  "version": "2.1.13",
+  "version": "2.1.14",
   "tools": [
     {
       "id": "work",
@@ -11,7 +11,9 @@
       "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.8",
       "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.8",
       "installArgs": {
-        "win": [],
+        "win": [
+          "/S"
+        ],
         "mac": []
       },
       "paths": {
@@ -23,6 +25,13 @@
           "/Applications/YoraitoWork.app",
           "~/Applications/YoraitoWork.app"
         ]
+      },
+      "downloads": {
+        "win": {
+          "file": "yoraitowork-win-x64-0.1.0-alpha.8.exe",
+          "url": "https://github.com/YoraitoAI/yoraitowork/releases/download/work-v0.1.0-alpha.8/yoraitowork-win-x64-0.1.0-alpha.8.exe",
+          "sha256": "42778eb55d5555572aed2339618a18ebea9e46a0d363b90e01961f56a5fd6798"
+        }
       }
     },
     {
@@ -51,6 +60,13 @@
           "/Applications/Yoraito.app",
           "~/Applications/Yoraito.app"
         ]
+      },
+      "downloads": {
+        "win": {
+          "file": "Yoraito-Setup-0.1.0-alpha.4.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-model-diff/releases/download/v0.1.0-alpha.4/Yoraito-Setup-0.1.0-alpha.4.exe",
+          "sha256": "ec031f941806e9a730121211b16de0e40637795cbd7cc85f6c7274b062ba94bf"
+        }
       }
     },
     {
@@ -84,6 +100,13 @@
         "args": [
           "mcp"
         ]
+      },
+      "downloads": {
+        "win": {
+          "file": "yoraito-sync-setup.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-sync/releases/download/v0.1.0-alpha.4/yoraito-sync-setup.exe",
+          "sha256": "144a6a1f81bbbe681731f605d5f422a827dc228d8195a6295a38147552fcab0b"
+        }
       }
     },
     {
@@ -109,6 +132,13 @@
       "mcp": {
         "win": "%LOCALAPPDATA%/Programs/Yoraito Reporting/resources/mcp/yoraito-reporting-mcp.exe",
         "args": []
+      },
+      "downloads": {
+        "win": {
+          "file": "reporting-setup-0.1.0-alpha.5.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-reporting/releases/download/v0.1.0-alpha.5/reporting-setup-0.1.0-alpha.5.exe",
+          "sha256": "c0d9a60bdef114fab18632e938375c2feeddb846b559c2389bac4fa223807038"
+        }
       }
     },
     {
@@ -134,6 +164,13 @@
       "mcp": {
         "win": "%LOCALAPPDATA%/Programs/Yoraito Tax/resources/mcp/yoraito-tax-mcp.exe",
         "args": []
+      },
+      "downloads": {
+        "win": {
+          "file": "tax-setup-0.1.0-alpha.6.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-tax/releases/download/v0.1.0-alpha.6/tax-setup-0.1.0-alpha.6.exe",
+          "sha256": "2889b3f40418148008424d4d25e3a47b615daec4fab7604e08dd20b904f5dad9"
+        }
       }
     },
     {
@@ -159,6 +196,13 @@
       "mcp": {
         "win": "%LOCALAPPDATA%/Programs/Yoraito Recon/resources/mcp/yoraito-recon-mcp.exe",
         "args": []
+      },
+      "downloads": {
+        "win": {
+          "file": "recon-setup-0.1.0-alpha.6.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-recon/releases/download/v0.1.0-alpha.6/recon-setup-0.1.0-alpha.6.exe",
+          "sha256": "fe3a683682155e047b06e6f804ed51e1cb72b700cc04a95a17096d0d94a970cc"
+        }
       }
     },
     {
@@ -184,6 +228,13 @@
       "mcp": {
         "win": "%LOCALAPPDATA%/Programs/Yoraito Cap Table/resources/mcp/yoraito-captable-mcp.exe",
         "args": []
+      },
+      "downloads": {
+        "win": {
+          "file": "captable-setup-0.1.0-alpha.6.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-captable/releases/download/v0.1.0-alpha.6/captable-setup-0.1.0-alpha.6.exe",
+          "sha256": "85a17651d4a18c94885859abfc79ee6fcc60b0edd7d50562582694c3829e95a6"
+        }
       }
     },
     {
@@ -227,6 +278,13 @@
       "mcp": {
         "win": "%LOCALAPPDATA%/Programs/Yoraito Expenses/resources/mcp/yoraito-expenses-mcp.exe",
         "args": []
+      },
+      "downloads": {
+        "win": {
+          "file": "expenses-setup-0.1.0-alpha.5.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-expenses/releases/download/v0.1.0-alpha.5/expenses-setup-0.1.0-alpha.5.exe",
+          "sha256": "aa7f8d0093b008be983fe3fa8c4013908a1b320d8724848d5b5f83a78352ecf6"
+        }
       }
     }
   ],
