@@ -1,5 +1,5 @@
 {
-  "version": "2.1.15",
+  "version": "2.1.16",
   "tools": [
     {
       "id": "work",
@@ -7,9 +7,9 @@
       "category": "Workspace",
       "kind": "Workspace",
       "description": "The free finance agent workspace: files, flows, approvals and evidence in one local app.",
-      "version": "0.1.0-alpha.9",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.9",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.9",
+      "version": "0.1.0-alpha.10",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.10",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.10",
       "installArgs": {
         "win": [
           "/S"
@@ -28,9 +28,9 @@
       },
       "downloads": {
         "win": {
-          "file": "yoraitowork-win-x64-0.1.0-alpha.9.exe",
-          "url": "https://github.com/YoraitoAI/yoraitowork/releases/download/work-v0.1.0-alpha.9/yoraitowork-win-x64-0.1.0-alpha.9.exe",
-          "sha256": "dabbeeec13556902b8fe049a263c3a9c3c0731edec97d47fe6629bce1faef58d"
+          "file": "yoraitowork-win-x64-0.1.0-alpha.10.exe",
+          "url": "https://github.com/YoraitoAI/yoraitowork/releases/download/work-v0.1.0-alpha.10/yoraitowork-win-x64-0.1.0-alpha.10.exe",
+          "sha256": "179660cda47c6767df523b282f202833383ad98e8a97c25dce7f9596a4cc7ae6"
         }
       }
     },
@@ -40,11 +40,11 @@
       "category": "Models",
       "kind": "Desktop",
       "description": "Compare two Excel or CSV models: cells, formulas, structure and downstream impact.",
-      "version": "0.1.0-alpha.4",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/tag/v0.1.0-alpha.4",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/tag/v0.1.0-alpha.4",
+      "version": "0.1.0-alpha.5",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/tag/v0.1.0-alpha.5",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-model-diff/releases/tag/v0.1.0-alpha.5",
       "installers": {
-        "win": "Yoraito-Setup-0.1.0-alpha.4.exe"
+        "win": "Yoraito-Setup-0.1.0-alpha.5.exe"
       },
       "installArgs": {
         "win": [
@@ -63,9 +63,9 @@
       },
       "downloads": {
         "win": {
-          "file": "Yoraito-Setup-0.1.0-alpha.4.exe",
-          "url": "https://github.com/YoraitoAI/yoraito-model-diff/releases/download/v0.1.0-alpha.4/Yoraito-Setup-0.1.0-alpha.4.exe",
-          "sha256": "ec031f941806e9a730121211b16de0e40637795cbd7cc85f6c7274b062ba94bf"
+          "file": "Yoraito-Setup-0.1.0-alpha.5.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-model-diff/releases/download/v0.1.0-alpha.5/Yoraito-Setup-0.1.0-alpha.5.exe",
+          "sha256": "c5b732bd29d353f7f3df72aea07fa975faae76aa288cc8d69fbe8ec769d63783"
         }
       }
     },
@@ -115,9 +115,9 @@
       "category": "Reporting",
       "kind": "Desktop",
       "description": "KPIs, budget variance, statements, scorecard, MIS pack and review/sign-off from a trial balance.",
-      "version": "0.1.0-alpha.5",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.5",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.5",
+      "version": "0.1.0-alpha.6",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.6",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.6",
       "installArgs": {
         "win": [
           "/S"
@@ -135,9 +135,9 @@
       },
       "downloads": {
         "win": {
-          "file": "reporting-setup-0.1.0-alpha.5.exe",
-          "url": "https://github.com/YoraitoAI/yoraito-reporting/releases/download/v0.1.0-alpha.5/reporting-setup-0.1.0-alpha.5.exe",
-          "sha256": "c0d9a60bdef114fab18632e938375c2feeddb846b559c2389bac4fa223807038"
+          "file": "reporting-setup-0.1.0-alpha.6.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-reporting/releases/download/v0.1.0-alpha.6/reporting-setup-0.1.0-alpha.6.exe",
+          "sha256": "c8c1391feac40fd7e416b657ca4c61b4fdaa1b699c7c6f82f549b05539b569af"
         }
       }
     },
@@ -147,9 +147,9 @@
       "category": "Tax",
       "kind": "Desktop",
       "description": "Local US individual tax preparation with documents, Form 1040, schedules and an evidence trail.",
-      "version": "0.1.0-alpha.6",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.6",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.6",
+      "version": "0.1.0-alpha.7",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.7",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.7",
       "installArgs": {
         "win": [
           "/S"
@@ -167,9 +167,9 @@
       },
       "downloads": {
         "win": {
-          "file": "tax-setup-0.1.0-alpha.6.exe",
-          "url": "https://github.com/YoraitoAI/yoraito-tax/releases/download/v0.1.0-alpha.6/tax-setup-0.1.0-alpha.6.exe",
-          "sha256": "2889b3f40418148008424d4d25e3a47b615daec4fab7604e08dd20b904f5dad9"
+          "file": "tax-setup-0.1.0-alpha.7.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-tax/releases/download/v0.1.0-alpha.7/tax-setup-0.1.0-alpha.7.exe",
+          "sha256": "2753de3b2a786d00d0c7392a6bb76010f770c6be5dd1bcc4257df865aaaef34d"
         }
       }
     },
@@ -179,9 +179,9 @@
       "category": "Close",
       "kind": "Desktop",
       "description": "Match GL, bank, subledger and processor files; review exceptions and export an Excel reconciliation.",
-      "version": "0.1.0-alpha.6",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-recon/releases/tag/v0.1.0-alpha.6",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-recon/releases/tag/v0.1.0-alpha.6",
+      "version": "0.1.0-alpha.7",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-recon/releases/tag/v0.1.0-alpha.7",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-recon/releases/tag/v0.1.0-alpha.7",
       "installArgs": {
         "win": [
           "/S"
@@ -199,9 +199,9 @@
       },
       "downloads": {
         "win": {
-          "file": "recon-setup-0.1.0-alpha.6.exe",
-          "url": "https://github.com/YoraitoAI/yoraito-recon/releases/download/v0.1.0-alpha.6/recon-setup-0.1.0-alpha.6.exe",
-          "sha256": "fe3a683682155e047b06e6f804ed51e1cb72b700cc04a95a17096d0d94a970cc"
+          "file": "recon-setup-0.1.0-alpha.7.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-recon/releases/download/v0.1.0-alpha.7/recon-setup-0.1.0-alpha.7.exe",
+          "sha256": "d4086bf575998b8f86b955c7bcdc46f128176436041345d436882979ff7fa14a"
         }
       }
     },

@@ -1,7 +1,7 @@
 {
   "name": "yoraito-desktop",
   "productName": "Yoraito Desktop",
-  "version": "2.1.15",
+  "version": "2.1.16",
   "description": "One Yoraito desktop app for Model Diff, Sync and the rest of the Labs tools.",
   "main": "main.js",
   "private": true,

@@ -25,7 +25,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p platform/modules
-          gh release download v0.1.0-alpha.4 --repo YoraitoAI/yoraito-model-diff --pattern 'Yoraito-Setup-0.1.0-alpha.4.exe' --dir platform/modules --clobber
+          gh release download v0.1.0-alpha.5 --repo YoraitoAI/yoraito-model-diff --pattern 'Yoraito-Setup-0.1.0-alpha.5.exe' --dir platform/modules --clobber
           gh release download v0.1.0-alpha.5 --repo YoraitoAI/yoraito-sync --pattern 'yoraito-sync-setup.exe' --dir platform/modules --clobber
           ls -lh platform/modules
       - name: Build the catalogue and installer
