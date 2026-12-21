@@ -1,5 +1,5 @@
 {
-  "version": "2.1.16",
+  "version": "2.1.17",
   "tools": [
     {
       "id": "work",
@@ -7,9 +7,9 @@
       "category": "Workspace",
       "kind": "Workspace",
       "description": "The free finance agent workspace: files, flows, approvals and evidence in one local app.",
-      "version": "0.1.0-alpha.10",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.10",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.10",
+      "version": "0.1.0-alpha.12",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.12",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.12",
       "installArgs": {
         "win": [
           "/S"
@@ -28,9 +28,9 @@
       },
       "downloads": {
         "win": {
-          "file": "yoraitowork-win-x64-0.1.0-alpha.10.exe",
-          "url": "https://github.com/YoraitoAI/yoraitowork/releases/download/work-v0.1.0-alpha.10/yoraitowork-win-x64-0.1.0-alpha.10.exe",
-          "sha256": "179660cda47c6767df523b282f202833383ad98e8a97c25dce7f9596a4cc7ae6"
+          "file": "yoraitowork-win-x64-0.1.0-alpha.12.exe",
+          "url": "https://github.com/YoraitoAI/yoraitowork/releases/download/work-v0.1.0-alpha.12/yoraitowork-win-x64-0.1.0-alpha.12.exe",
+          "sha256": "6f48ba53c3b673465fa38f9572e0cf97b37f9dd9a6bd5f1c735f0ad2970fd1c8"
         }
       }
     },
@@ -147,9 +147,9 @@
       "category": "Tax",
       "kind": "Desktop",
       "description": "Local US individual tax preparation with documents, Form 1040, schedules and an evidence trail.",
-      "version": "0.1.0-alpha.7",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.7",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.7",
+      "version": "0.1.0-alpha.8",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.8",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.8",
       "installArgs": {
         "win": [
           "/S"
@@ -167,9 +167,9 @@
       },
       "downloads": {
         "win": {
-          "file": "tax-setup-0.1.0-alpha.7.exe",
-          "url": "https://github.com/YoraitoAI/yoraito-tax/releases/download/v0.1.0-alpha.7/tax-setup-0.1.0-alpha.7.exe",
-          "sha256": "2753de3b2a786d00d0c7392a6bb76010f770c6be5dd1bcc4257df865aaaef34d"
+          "file": "tax-setup-0.1.0-alpha.8.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-tax/releases/download/v0.1.0-alpha.8/tax-setup-0.1.0-alpha.8.exe",
+          "sha256": "58e563e74f3eaf4d40bc2aa5f5e1263d974edaa9df54283cb20f0dadc0caa269"
         }
       }
     },
