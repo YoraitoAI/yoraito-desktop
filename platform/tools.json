@@ -1,5 +1,5 @@
 {
-  "version": "2.1.18",
+  "version": "2.1.19",
   "tools": [
     {
       "id": "work",
@@ -147,9 +147,9 @@
       "category": "Tax",
       "kind": "Desktop",
       "description": "Local US individual tax preparation with documents, Form 1040, schedules and an evidence trail.",
-      "version": "0.1.0-alpha.9",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.9",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.9",
+      "version": "0.1.0-alpha.10",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.10",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.10",
       "installArgs": {
         "win": [
           "/S"
@@ -167,9 +167,9 @@
       },
       "downloads": {
         "win": {
-          "file": "tax-setup-0.1.0-alpha.9.exe",
-          "url": "https://github.com/YoraitoAI/yoraito-tax/releases/download/v0.1.0-alpha.9/tax-setup-0.1.0-alpha.9.exe",
-          "sha256": "73f7e2e795a1cae9ead70d5dfc39e6f2914fff13a03e7377c413e3ab1fc84d66"
+          "file": "tax-setup-0.1.0-alpha.10.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-tax/releases/download/v0.1.0-alpha.10/tax-setup-0.1.0-alpha.10.exe",
+          "sha256": "08a310b577c1a3b9957f7372a529335621e399b2ed5e9bb4a13d0469c33bd3f3"
         }
       }
     },
