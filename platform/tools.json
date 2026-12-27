@@ -1,5 +1,5 @@
 {
-  "version": "2.1.17",
+  "version": "2.1.18",
   "tools": [
     {
       "id": "work",
@@ -7,9 +7,9 @@
       "category": "Workspace",
       "kind": "Workspace",
       "description": "The free finance agent workspace: files, flows, approvals and evidence in one local app.",
-      "version": "0.1.0-alpha.12",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.12",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.12",
+      "version": "0.1.0-alpha.13",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.13",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.13",
       "installArgs": {
         "win": [
           "/S"
@@ -28,9 +28,9 @@
       },
       "downloads": {
         "win": {
-          "file": "yoraitowork-win-x64-0.1.0-alpha.12.exe",
-          "url": "https://github.com/YoraitoAI/yoraitowork/releases/download/work-v0.1.0-alpha.12/yoraitowork-win-x64-0.1.0-alpha.12.exe",
-          "sha256": "6f48ba53c3b673465fa38f9572e0cf97b37f9dd9a6bd5f1c735f0ad2970fd1c8"
+          "file": "yoraitowork-win-x64-0.1.0-alpha.13.exe",
+          "url": "https://github.com/YoraitoAI/yoraitowork/releases/download/work-v0.1.0-alpha.13/yoraitowork-win-x64-0.1.0-alpha.13.exe",
+          "sha256": "8adb15f374315c5feb08a9d05a88bff7777cc3d1da7aa0a646dd1280afe1f717"
         }
       }
     },
@@ -115,9 +115,9 @@
       "category": "Reporting",
       "kind": "Desktop",
       "description": "KPIs, budget variance, statements, scorecard, MIS pack and review/sign-off from a trial balance.",
-      "version": "0.1.0-alpha.6",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.6",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.6",
+      "version": "0.1.0-alpha.7",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.7",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.7",
       "installArgs": {
         "win": [
           "/S"
@@ -135,9 +135,9 @@
       },
       "downloads": {
         "win": {
-          "file": "reporting-setup-0.1.0-alpha.6.exe",
-          "url": "https://github.com/YoraitoAI/yoraito-reporting/releases/download/v0.1.0-alpha.6/reporting-setup-0.1.0-alpha.6.exe",
-          "sha256": "c8c1391feac40fd7e416b657ca4c61b4fdaa1b699c7c6f82f549b05539b569af"
+          "file": "reporting-setup-0.1.0-alpha.7.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-reporting/releases/download/v0.1.0-alpha.7/reporting-setup-0.1.0-alpha.7.exe",
+          "sha256": "075ab3e3d59b3fc8408e5061a742e4144e9191c7d4ed2bbb799fbf8ec6c2f4c9"
         }
       }
     },
@@ -147,9 +147,9 @@
       "category": "Tax",
       "kind": "Desktop",
       "description": "Local US individual tax preparation with documents, Form 1040, schedules and an evidence trail.",
-      "version": "0.1.0-alpha.8",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.8",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.8",
+      "version": "0.1.0-alpha.9",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.9",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-tax/releases/tag/v0.1.0-alpha.9",
       "installArgs": {
         "win": [
           "/S"
@@ -167,9 +167,9 @@
       },
       "downloads": {
         "win": {
-          "file": "tax-setup-0.1.0-alpha.8.exe",
-          "url": "https://github.com/YoraitoAI/yoraito-tax/releases/download/v0.1.0-alpha.8/tax-setup-0.1.0-alpha.8.exe",
-          "sha256": "58e563e74f3eaf4d40bc2aa5f5e1263d974edaa9df54283cb20f0dadc0caa269"
+          "file": "tax-setup-0.1.0-alpha.9.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-tax/releases/download/v0.1.0-alpha.9/tax-setup-0.1.0-alpha.9.exe",
+          "sha256": "73f7e2e795a1cae9ead70d5dfc39e6f2914fff13a03e7377c413e3ab1fc84d66"
         }
       }
     },
