@@ -1,5 +1,5 @@
 {
-  "version": "2.1.21",
+  "version": "2.1.22",
   "tools": [
     {
       "id": "work",
@@ -115,9 +115,9 @@
       "category": "Reporting",
       "kind": "Desktop",
       "description": "KPIs, budget variance, statements, scorecard, MIS pack and review/sign-off from a trial balance.",
-      "version": "0.1.0-alpha.7",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.7",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.7",
+      "version": "0.1.0-alpha.8",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.8",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.8",
       "installArgs": {
         "win": [
           "/S"
@@ -135,9 +135,9 @@
       },
       "downloads": {
         "win": {
-          "file": "reporting-setup-0.1.0-alpha.7.exe",
-          "url": "https://github.com/YoraitoAI/yoraito-reporting/releases/download/v0.1.0-alpha.7/reporting-setup-0.1.0-alpha.7.exe",
-          "sha256": "075ab3e3d59b3fc8408e5061a742e4144e9191c7d4ed2bbb799fbf8ec6c2f4c9"
+          "file": "reporting-setup-0.1.0-alpha.8.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-reporting/releases/download/v0.1.0-alpha.8/reporting-setup-0.1.0-alpha.8.exe",
+          "sha256": "1d907967627dc858a81c038a5d4de8da85379df8c6d5bb75946e9ce416e73e4b"
         }
       }
     },
