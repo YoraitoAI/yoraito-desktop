@@ -1,5 +1,5 @@
 {
-  "version": "2.1.22",
+  "version": "2.1.23",
   "tools": [
     {
       "id": "work",
@@ -7,9 +7,9 @@
       "category": "Workspace",
       "kind": "Workspace",
       "description": "The free finance agent workspace: files, flows, approvals and evidence in one local app.",
-      "version": "0.1.0-alpha.13",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.13",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.13",
+      "version": "0.1.0-alpha.14",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.14",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraitowork/releases/tag/work-v0.1.0-alpha.14",
       "installArgs": {
         "win": [
           "/S"
@@ -28,9 +28,9 @@
       },
       "downloads": {
         "win": {
-          "file": "yoraitowork-win-x64-0.1.0-alpha.13.exe",
-          "url": "https://github.com/YoraitoAI/yoraitowork/releases/download/work-v0.1.0-alpha.13/yoraitowork-win-x64-0.1.0-alpha.13.exe",
-          "sha256": "8adb15f374315c5feb08a9d05a88bff7777cc3d1da7aa0a646dd1280afe1f717"
+          "file": "yoraitowork-win-x64-0.1.0-alpha.14.exe",
+          "url": "https://github.com/YoraitoAI/yoraitowork/releases/download/work-v0.1.0-alpha.14/yoraitowork-win-x64-0.1.0-alpha.14.exe",
+          "sha256": "bcc694f5e8d26bbd8ee61362174f73fd20ab4843f602c8b0687930c5fa6c594e"
         }
       }
     },
