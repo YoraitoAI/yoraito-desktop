@@ -1,5 +1,5 @@
 {
-  "version": "2.1.25",
+  "version": "2.1.26",
   "tools": [
     {
       "id": "work",
@@ -115,9 +115,9 @@
       "category": "Reporting",
       "kind": "Desktop",
       "description": "KPIs, budget variance, statements, scorecard, MIS pack and review/sign-off from a trial balance.",
-      "version": "0.1.0-alpha.9",
-      "releaseUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.9",
-      "downloadUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.9",
+      "version": "0.1.0-alpha.10",
+      "releaseUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.10",
+      "downloadUrl": "https://github.com/YoraitoAI/yoraito-reporting/releases/tag/v0.1.0-alpha.10",
       "installArgs": {
         "win": [
           "/S"
@@ -135,9 +135,9 @@
       },
       "downloads": {
         "win": {
-          "file": "reporting-setup-0.1.0-alpha.9.exe",
-          "url": "https://github.com/YoraitoAI/yoraito-reporting/releases/download/v0.1.0-alpha.9/reporting-setup-0.1.0-alpha.9.exe",
-          "sha256": "b22ecd2aca0569cb9402d7f0539ef4234f910ddcb383f53fe298bd5e414cebff"
+          "file": "reporting-setup-0.1.0-alpha.10.exe",
+          "url": "https://github.com/YoraitoAI/yoraito-reporting/releases/download/v0.1.0-alpha.10/reporting-setup-0.1.0-alpha.10.exe",
+          "sha256": "a77d3ddd6959b38856638ba64ba49b202111fb0acfa944d72c871ae5d7589c4c"
         }
       }
     },
